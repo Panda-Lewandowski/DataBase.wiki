@@ -12,7 +12,7 @@
 |9. Приведение и преобразования типа Transact-SQL|<a href='../wiki/9.-Приведение-и-преобразования-типа-Transact-SQL'>:large_blue_circle:</a>|
 |10. Представления T-SQL|<a href='../wiki/10.-Представления-T-SQL'>:large_blue_circle:</a>|
 |11. Скалярные выражения Transact-SQL|<a href='../wiki/11.-Скалярные-выражения-Transact-SQL'>:large_blue_circle:</a>|
-|12. Логические выражения Transact-SQL||
+|12. Логические выражения Transact-SQL|<a href='../wiki/12.-Логические-выражения-Transact-SQL'>:large_blue_circle:</a>|
 |13. Табличные выражения Transact-SQL||
 |14. Обобщенные табличные выражения Transact-SQL||
 |15. Инструкции языка управления потоком Transact-SQL|<a href='../wiki/15.-Инструкции-языка-управления-потоком-Transact-SQL'>:large_blue_circle:</a>|
