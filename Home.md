@@ -14,7 +14,7 @@
 |11. Скалярные выражения Transact-SQL|<a href='../wiki/11.-Скалярные-выражения-Transact-SQL'>:large_blue_circle:</a>|
 |12. Логические выражения Transact-SQL|<a href='../wiki/12.-Логические-выражения-Transact-SQL'>:large_blue_circle:</a>|
 |13. Табличные выражения Transact-SQL|<a href='../wiki/13.-Табличные-выражения-Transact-SQL'>:large_blue_circle:</a>|
-|14. Обобщенные табличные выражения Transact-SQL||
+|14. Обобщенные табличные выражения Transact-SQL|<a href='../wiki/14.-Обобщенные-табличные-выражения-Transact-SQL'>:large_blue_circle:</a>|
 |15. Инструкции языка управления потоком Transact-SQL|<a href='../wiki/15.-Инструкции-языка-управления-потоком-Transact-SQL'>:large_blue_circle:</a>|
 |16. Условие поиска T-SQL|<a href='../wiki/16.-Условие-поиска-T-SQL'>:large_blue_circle:</a>|
 |17. Сценарии и пакеты Transact-SQL|<a href='../wiki/17.-Сценарии-и-пакеты-Transact-SQL'>:large_blue_circle:</a>|
