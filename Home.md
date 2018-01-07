@@ -19,7 +19,7 @@
 |16. Условие поиска T-SQL|<a href='../wiki/16.-Условие-поиска-T-SQL'>:large_blue_circle:</a>|
 |17. Сценарии и пакеты Transact-SQL|<a href='../wiki/17.-Сценарии-и-пакеты-Transact-SQL'>:large_blue_circle:</a>|
 |18. Инструкции языка описания данных Transact-SQL|<a href='../wiki/18.-Инструкции-языка-описания-данных-Transact-SQL'>:large_blue_circle:</a>|
-|19. Ограничения целостности Transact-SQL||
+|19. Ограничения целостности Transact-SQL|<a href='../wiki/19.-Ограничения-целостности-Transact-SQL'>:large_blue_circle:</a>|
 |20. Инструкции языка обработки данных Transact-SQL|<a href='../wiki/20.-Инструкции-языка-обработки-данных-Transact-SQL'>:large_blue_circle:</a>|
 |21. Инструкции языка контроля доступа к данным Transact-SQL. Инструкции безопасности T-SQL|<a href='../../21.-Инструкции-языка-контроля-доступа-к-данным-Transact-SQL.-Инструкции-безопасности-T-SQL'>:large_blue_circle:</a>|
 |22. Инструкции управления транзакциями T-SQL|<a href='../wiki/22.-Инструкции-управления-транзакциями-T-SQL'>:large_blue_circle:</a>|
