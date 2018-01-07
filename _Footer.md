@@ -1,0 +1,1 @@
+<h2> <a href="https://github.com/Panda-Lewandowski/DataBase/tree/master/Lectures"> Конспект лекций </a> </h2>
